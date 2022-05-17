@@ -6,7 +6,7 @@
 1. Button to display the next quote
 <br>
 
-**Stage 3**
+**Stage 2**
 1. Breadcrumb display
 1. List of authors (filter links)
 1. Tag list (filter links)
@@ -22,7 +22,13 @@
    1. the ability to adjust the password and mail
    1. add quote form (fields: quote, author, source, tag)
    1. user data: name, place, year of birth, about yourself, photo, contact links. Ability to make each field public/hidden.
+<br>
+
+**Stage 4**
 1. Quote moderation system
+<br>
+
+**Stage 5**
 1. Filter by quote source:
    1. quotes added by the creator of the site,
    1. quotes added by users,
