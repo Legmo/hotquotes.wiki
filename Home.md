@@ -1,4 +1,4 @@
-HotQuotes — it is single page application built on React JS technology. 
+HotQuotes — it is single page web application built on React JS technology. 
 Application displays randomly quotes from a pre-prepared storage. 
 
 Each quotе can be assigned the following data:
