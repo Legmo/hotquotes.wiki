@@ -16,12 +16,12 @@
 **Stage 3**
 1. Transferring a storage system to a database
 1. Ability to add your own quotes - personal account
-  - registration - email
-  - generating and sending a password to the mail + the ability to change + the ability to set a login (in addition to the email address)
-  - authorization - email/login + password
-  - the ability to adjust the password and mail
-  - add quote form (fields: quote, author, source, tag)
-  - user data: name, place, year of birth, about yourself, photo, contact links. Ability to make each field public/hidden.
+   1. registration - email
+   1. generating and sending a password to the mail + the ability to change + the ability to set a login (in addition to the email address)
+   1. authorization - email/login + password
+   1. the ability to adjust the password and mail
+   1. add quote form (fields: quote, author, source, tag)
+   1. user data: name, place, year of birth, about yourself, photo, contact links. Ability to make each field public/hidden.
 1. Quote moderation system
 1. Filter by quote source:
    1. quotes added by the creator of the site,
