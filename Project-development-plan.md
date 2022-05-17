@@ -30,6 +30,7 @@
    1. quotes added by users,
    1. quotes added by a specific user (user page),
    1. all quotes
+<br>
 
 **Stage 5**
 1. Quote moderation system
