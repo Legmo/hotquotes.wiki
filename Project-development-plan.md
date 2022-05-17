@@ -35,3 +35,21 @@
 **Stage 5**
 1. Quote moderation system
 <br>
+
+**Next**
+1. Search system (by qoutes text, by users, by authors, by tags, by sources)
+1. Select few categories to display (filter)
+1. Remember the filter for the user - only filtered ones will be shown
+1. Quote counter for each category (tag, author...)
+1. «Copy to clipboard» button
+1. Share functionality (nice presentation of the quote, including for embedding in social networks)
+1. Admin panel
+   1. editing quotes (text, author, source, categories)
+   1. private/public flag
+   1. «Show in "Quotes of the day"» flag
+   1. browser/phone integration - show a random quote once a day (quotes of the day)
+1. User page
+   1. display user quotes that are hidden for other users
+   1. subscription to other people's pages + update notifications
+   1. a set of quotes visible only for me
+   1. share your page with quotes, or keep it for yourself
