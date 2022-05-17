@@ -25,12 +25,12 @@
 <br>
 
 **Stage 4**
-1. Quote moderation system
-<br>
-
-**Stage 5**
 1. Filter by quote source:
    1. quotes added by the creator of the site,
    1. quotes added by users,
    1. quotes added by a specific user (user page),
    1. all quotes
+
+**Stage 5**
+1. Quote moderation system
+<br>
