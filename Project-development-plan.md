@@ -56,3 +56,4 @@
 1. Mobile version of application (prototype -> design -> frontend)
 1. Multilingual support
 1. Create personal collections of quotes
+1. Favorites functionality 
