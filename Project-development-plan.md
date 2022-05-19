@@ -53,3 +53,4 @@
    1. subscription to other people's pages + update notifications
    1. a set of quotes visible only for me
    1. share your page with quotes, or keep it for yourself
+1. Mobile version of application (prototype -> design -> frontend)
