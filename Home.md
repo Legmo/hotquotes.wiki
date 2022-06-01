@@ -16,9 +16,11 @@ In the future, it is planned to create a personal accounts and the possibility o
 ## Wiki
 We also use the [GitHub Discussions](https://github.com/Legmo/hotquotes/discussions) to share useful information about this project with you.
 <br>
+<br>
 
 ## Contributing
 We have a [contributing guide](https://github.com/Legmo/hotquotes/blob/master/CONTRIBUTING.md).
+<br>
 <br>
 
 ## Contact
