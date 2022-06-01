@@ -12,6 +12,7 @@ In the future, it is planned to create a personal accounts and the possibility o
 
 ## Wiki table of contents
 - [Project development plan](https://github.com/Legmo/hotquotes/wiki/Project-development-plan)
+<br>
 
 ## Discussions
 We also use the [GitHub Discussions](https://github.com/Legmo/hotquotes/discussions) to share useful information about this project with you.
