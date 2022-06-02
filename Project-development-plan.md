@@ -1,4 +1,6 @@
 **Stage 1 (MVP)**
+1. Project setup
+1. Basic page structure create
 1. Quotes storage system (JSON-file)
 1. Random quote display
 1. Display quote, author, source and tags
