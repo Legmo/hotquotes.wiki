@@ -1,16 +1,15 @@
 **Stage 1 (MVP)**
-1. Project development plan
-1. Citation storage system (JSON)
+1. Quotes storage system (JSON-file)
 1. Random quote display
-1. Display quote and author tags
+1. Display quote, author, source and tags
 1. Button to display the next quote
 <br>
 
 **Stage 2**
-1. Breadcrumb display
 1. List of authors (filter links)
 1. Tag list (filter links)
-1. When clicking on an author's or tag's link (in the list or next to a quote), display only quotes from this author/section. At the same time, refresh the breadcrumbs.
+1. Breadcrumb display — display applied filters?
+1. Filtering - when clicking on an author's or tag's link (in the list or next to a quote), display only quotes from this author/section. At the same time, refresh the breadcrumbs.
 <br>
 
 **Stage 3**
