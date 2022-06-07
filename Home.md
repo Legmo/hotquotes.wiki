@@ -11,7 +11,7 @@ In the future, it is planned to create a personal accounts and the possibility o
 <br>
 
 ## Wiki table of contents
-- [Project development plan](https://github.com/Legmo/hotquotes/wiki/Project-development-plan)
+- [Project development plan (roadmap)](https://github.com/Legmo/hotquotes/wiki/Project-development-plan)
 <br>
 
 ## Discussions
