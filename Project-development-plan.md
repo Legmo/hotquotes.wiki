@@ -8,8 +8,8 @@
 <br>
 
 **Stage 2**
-- [ ] List of authors (filter links)
-- [ ] Tag list (filter links)
+- [x] List of authors (filter links)
+- [x] Tag list (filter links)
 - [ ] Breadcrumb display — display applied filters?
 - [ ] Filtering - when clicking on an author's or tag's link (in the list or next to a quote), display only quotes from this author/section. At the same time, refresh the breadcrumbs.
 <br>
