@@ -1,9 +1,9 @@
 **Stage 1 (MVP)**
-- [x]. Project setup
-- [x]. Basic page structure create
-- [x]. Quotes storage system (JSON-file)
-- [x]. Random quote display
-- [x]. Display quote, author, source and tags
+- [x] Project setup
+- [x] Basic page structure create
+- [x] Quotes storage system (JSON-file)
+- [x] Random quote display
+- [x] Display quote, author, source and tags
 - Button to display the next quote
 <br>
 
@@ -15,7 +15,7 @@
 <br>
 
 **Stage 3**
-- [x]. Transferring a storage system to a database ([Airtable](https://airtable.com/) now)
+- [x] Transferring a storage system to a database ([Airtable](https://airtable.com/) now)
 - Creation and configuration of a special backend server. Presumably it will be [Node.js](https://nodejs.org/en/) and [Express](https://expressjs.com/)
 - Ability to add your own quotes - personal account
    - registration - email
