@@ -4,7 +4,7 @@
 - [x] Quotes storage system (JSON-file)
 - [x] Random quote display
 - [x] Display quote, author, source and tags
-- [ ] Button to display the next quote
+- [x] Button to display the next quote
 <br>
 
 **Stage 2**
